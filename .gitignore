@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Node/NPM
+node-v*.zip
+node-v*-win-x64/
+package-lock.json
+npm-debug.log*
+
+# JVM/Java crash logs
+hs_err_pid*.log
+replay_pid*.log
+
+# Laravel
+.env
+.env.local
+.env.*.local
+storage/
+bootstrap/cache/
+*.log
+
+# Vite
+dist/
+.vite/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+build/
+dist/
+*.apk
+*.ipa

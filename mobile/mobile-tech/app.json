@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "STEG Tech",
+    "slug": "steg-tech",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "sdkVersion": "54.0.0",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "plugins": [
+      "expo-asset"
+    ],
+    "android": {
+      "package": "com.anonymous.stegtech"
+    }
+  }
+}
